@@ -1,0 +1,22 @@
+<div class="point-buy">
+    <p class="points{{#if left}} unspent{{/if}}"><strong>{{ left }}</strong> of {{ budget }} points left
+        <button type="button" class="unbutton" data-action="reset">Reset to 8</button></p>
+    <table>
+        <thead><tr><th>Ability</th><th>Score</th><th>Cost</th><th>Bonus</th><th>Total</th></tr></thead>
+        <tbody>
+            {{#each abilities}}
+            <tr data-key="{{ key }}">
+                <th scope="row">{{ label }}</th>
+                <td class="score">
+                    <button type="button" class="unbutton" data-action="lower" aria-label="Lower {{ label }}" {{ disabled (not canLower) }}><i class="fa-solid fa-minus" inert></i></button>
+                    <span>{{ score }}</span>
+                    <button type="button" class="unbutton" data-action="raise" aria-label="Raise {{ label }}" data-tooltip="{{ nextCost }}" {{ disabled (not canRaise) }}><i class="fa-solid fa-plus" inert></i></button>
+                </td>
+                <td>{{ cost }}</td>
+                <td>{{ gain }}</td>
+                <td><strong>{{ total }}</strong> ({{ mod }})</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</div>

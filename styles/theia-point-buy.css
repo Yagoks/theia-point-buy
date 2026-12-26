@@ -1,0 +1,13 @@
+.theia-point-buy .point-buy .points { display: flex; align-items: baseline; gap: 4px; margin: 0 0 8px; }
+.theia-point-buy .point-buy .points strong { font-size: var(--font-size-18, 1.2rem); }
+.theia-point-buy .point-buy .points button { margin-inline-start: auto; width: auto; text-decoration: underline; cursor: pointer; }
+.theia-point-buy .point-buy table { margin: 0; background: none; border: none; font-variant-numeric: tabular-nums; }
+.theia-point-buy .point-buy :is(th, td) { padding: 4px; text-align: center; }
+.theia-point-buy .point-buy th:first-child { text-align: start; }
+.theia-point-buy .point-buy .score span { display: inline-block; min-width: 2em; font-weight: bold; }
+.theia-point-buy .point-buy .score button { display: inline-grid; place-content: center; width: 24px; height: 24px; cursor: pointer; }
+.theia-point-buy .point-buy .score button:disabled { opacity: 0.3; cursor: default; }
+.theia-point-buy-sources { min-width: 160px; text-align: start; }
+.theia-point-buy-sources h4 { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 4px; font-weight: bold; }
+.theia-point-buy-sources ul { margin: 0; padding-inline-start: 16px; }
+.theia-point-buy-sources li { margin: 0; }
